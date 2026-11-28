@@ -1,0 +1,12 @@
+{
+  "description": "Phase 5 stub. Expand with real addresses later. No PoCs.",
+  "contracts": [
+    {
+      "id": "local-reentrancy-bank",
+      "path": "samples/reentrancy_bank.sol",
+      "expected_verdict": "high_risk",
+      "expected_swc": ["SWC-107"],
+      "set": "exploited_fixture"
+    }
+  ]
+}
